@@ -24,4 +24,4 @@ Um aplicativo móvel simples e eficiente desenvolvido com **React Native** para 
 
 1. **Clone o repositório:**
    ```bash
-   git clone [[https://github.com/SEU_USUARIO/listarNomes.git](https://github.com/SEU_USUARIO/listarNomes.git)](https://github.com/PortoCya/listarNomes-com-numero)
+   git clone [https://github.com/SEU_USUARIO/listarNomes.git](https://github.com/SEU_USUARIO/listarNomes.git)
